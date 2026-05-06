@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Job Portal</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Temporary global fallback for components missing in cached bundles -->
+    <script>
+      // If an old cached bundle references `Edit` before our React code loads,
+      // define a harmless placeholder component so the page doesn't crash.
+      // This will be removed after the client loads fresh chunks.
+      window.Edit = function Edit() { return null; };
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
